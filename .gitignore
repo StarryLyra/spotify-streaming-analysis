@@ -1,1 +1,10 @@
+# Ruwe Spotify data (persoonlijke data) niet tracken
+data/raw/*.json
+data/raw/*.pdf
+data/raw/*.csv
 
+# Negeer python cache bestanden
+__pycache__/
+*.pyc
+.venv/
+venv/
